@@ -1,1 +1,1 @@
-Ready to merge.
+Validate changes before merging.
